@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:29:10.121505+00:00",
+  "generated_at": "2026-12-16T10:06:47.937962+00:00",
   "history_days": 90,
   "health": {
     "status": "ok",
@@ -7,11 +7,6 @@
   },
   "sttm": {
     "ADL": [
-      {
-        "date": "2026-09-16",
-        "ex_ante": 10.0967,
-        "ex_post": 10.1967
-      },
       {
         "date": "2026-09-17",
         "ex_ante": 10.2,
@@ -455,20 +450,20 @@
       {
         "date": "2026-12-14",
         "ex_ante": 14.05,
-        "ex_post": null
+        "ex_post": 14.122
       },
       {
         "date": "2026-12-15",
         "ex_ante": 14.0,
         "ex_post": null
+      },
+      {
+        "date": "2026-12-16",
+        "ex_ante": 14.2044,
+        "ex_post": null
       }
     ],
     "BRI": [
-      {
-        "date": "2026-09-16",
-        "ex_ante": 10.319,
-        "ex_post": 10.46
-      },
       {
         "date": "2026-09-17",
         "ex_ante": 10.419,
@@ -912,20 +907,20 @@
       {
         "date": "2026-12-14",
         "ex_ante": 14.1455,
-        "ex_post": null
+        "ex_post": 14.205
       },
       {
         "date": "2026-12-15",
         "ex_ante": 14.2955,
         "ex_post": null
+      },
+      {
+        "date": "2026-12-16",
+        "ex_ante": 14.505,
+        "ex_post": null
       }
     ],
     "SYD": [
-      {
-        "date": "2026-09-16",
-        "ex_ante": 10.2,
-        "ex_post": 10.1967
-      },
       {
         "date": "2026-09-17",
         "ex_ante": 10.42,
@@ -1369,21 +1364,21 @@
       {
         "date": "2026-12-14",
         "ex_ante": 13.8633,
-        "ex_post": null
+        "ex_post": 14.0049
       },
       {
         "date": "2026-12-15",
         "ex_ante": 13.89,
         "ex_post": null
+      },
+      {
+        "date": "2026-12-16",
+        "ex_ante": 13.74,
+        "ex_post": null
       }
     ]
   },
   "dwgm": [
-    {
-      "date": "2026-09-16",
-      "price": 9.6044,
-      "is_forecast": 0
-    },
     {
       "date": "2026-09-17",
       "price": 9.2702,
@@ -1831,21 +1826,22 @@
     },
     {
       "date": "2026-12-15",
-      "price": 12.5601,
-      "is_forecast": 1
+      "price": 12.5579,
+      "is_forecast": 0
     },
     {
       "date": "2026-12-16",
-      "price": 11.7886,
+      "price": 12.5056,
+      "is_forecast": 1
+    },
+    {
+      "date": "2026-12-17",
+      "price": 11.8303,
       "is_forecast": 1
     }
   ],
   "storage": {
     "Dandenong LNG": [
-      {
-        "date": "2026-09-16",
-        "value": 650.99
-      },
       {
         "date": "2026-09-17",
         "value": 651.183
@@ -2201,13 +2197,13 @@
       {
         "date": "2026-12-14",
         "value": 611.493
+      },
+      {
+        "date": "2026-12-15",
+        "value": 610.428
       }
     ],
     "Iona UGS": [
-      {
-        "date": "2026-09-16",
-        "value": 12782.566
-      },
       {
         "date": "2026-09-17",
         "value": 12761.506
@@ -2563,15 +2559,15 @@
       {
         "date": "2026-12-14",
         "value": 9267.672
+      },
+      {
+        "date": "2026-12-15",
+        "value": 9207.767
       }
     ]
   },
   "weather": {
     "Adelaide": [
-      {
-        "date": "2026-09-16",
-        "hdd": 6.65
-      },
       {
         "date": "2026-09-17",
         "hdd": 8.95
@@ -2915,10 +2911,6 @@
     ],
     "Brisbane": [
       {
-        "date": "2026-09-16",
-        "hdd": 0.10000000000000142
-      },
-      {
         "date": "2026-09-17",
         "hdd": 0.9499999999999993
       },
@@ -3260,10 +3252,6 @@
       }
     ],
     "Melbourne": [
-      {
-        "date": "2026-09-16",
-        "hdd": 7.15
-      },
       {
         "date": "2026-09-17",
         "hdd": 6.65
@@ -3615,10 +3603,6 @@
     ],
     "Sydney": [
       {
-        "date": "2026-09-16",
-        "hdd": 4.4
-      },
-      {
         "date": "2026-09-17",
         "hdd": 4.800000000000001
       },
@@ -3954,11 +3938,6 @@
   },
   "flows": {
     "EGP": [
-      {
-        "date": "2026-09-16",
-        "value": 145.72400000000002,
-        "type": "pipeline"
-      },
       {
         "date": "2026-09-17",
         "value": 163.93900000000002,
@@ -4403,14 +4382,14 @@
         "date": "2026-12-14",
         "value": 192.70399999999998,
         "type": "pipeline"
+      },
+      {
+        "date": "2026-12-15",
+        "value": 156.519,
+        "type": "pipeline"
       }
     ],
     "Longford": [
-      {
-        "date": "2026-09-16",
-        "value": 614.597,
-        "type": "production"
-      },
       {
         "date": "2026-09-17",
         "value": 617.222,
@@ -4855,14 +4834,14 @@
         "date": "2026-12-14",
         "value": 461.406,
         "type": "production"
+      },
+      {
+        "date": "2026-12-15",
+        "value": 419.198,
+        "type": "production"
       }
     ],
     "SWQP": [
-      {
-        "date": "2026-09-16",
-        "value": 0.129,
-        "type": "pipeline"
-      },
       {
         "date": "2026-09-17",
         "value": 0.115,
@@ -5307,14 +5286,14 @@
         "date": "2026-12-14",
         "value": 4.072,
         "type": "pipeline"
+      },
+      {
+        "date": "2026-12-15",
+        "value": 0.116,
+        "type": "pipeline"
       }
     ],
     "QCLNG (Curtis Island)": [
-      {
-        "date": "2026-09-16",
-        "value": 1503.117,
-        "type": "lng_export"
-      },
       {
         "date": "2026-09-17",
         "value": 1513.683,
@@ -5759,14 +5738,14 @@
         "date": "2026-12-14",
         "value": 1422.568,
         "type": "lng_export"
+      },
+      {
+        "date": "2026-12-15",
+        "value": 1449.509,
+        "type": "lng_export"
       }
     ],
     "APLNG (Curtis Island)": [
-      {
-        "date": "2026-09-16",
-        "value": 1645.768,
-        "type": "lng_export"
-      },
       {
         "date": "2026-09-17",
         "value": 1680.525,
@@ -6211,14 +6190,14 @@
         "date": "2026-12-14",
         "value": 1606.803,
         "type": "lng_export"
+      },
+      {
+        "date": "2026-12-15",
+        "value": 1591.935,
+        "type": "lng_export"
       }
     ],
     "GLNG (Curtis Island)": [
-      {
-        "date": "2026-09-16",
-        "value": 727.915,
-        "type": "lng_export"
-      },
       {
         "date": "2026-09-17",
         "value": 690.586,
@@ -6663,14 +6642,14 @@
         "date": "2026-12-14",
         "value": 1045.055,
         "type": "lng_export"
+      },
+      {
+        "date": "2026-12-15",
+        "value": 1002.343,
+        "type": "lng_export"
       }
     ],
     "Moomba": [
-      {
-        "date": "2026-09-16",
-        "value": 209.2,
-        "type": "production"
-      },
       {
         "date": "2026-09-17",
         "value": 230.8,
@@ -7115,6 +7094,11 @@
         "date": "2026-12-14",
         "value": 220.0,
         "type": "production"
+      },
+      {
+        "date": "2026-12-15",
+        "value": 223.4,
+        "type": "production"
       }
     ]
   },
@@ -7122,20 +7106,20 @@
     "sttm": [
       {
         "hub": "ADL",
-        "price": 14.0
+        "price": 14.2044
       },
       {
         "hub": "BRI",
-        "price": 14.2955
+        "price": 14.505
       },
       {
         "hub": "SYD",
-        "price": 13.89
+        "price": 13.74
       }
     ],
     "dwgm": {
-      "date": "2026-12-14",
-      "price": 12.4333
+      "date": "2026-12-15",
+      "price": 12.5579
     },
     "weather": [
       {
@@ -7158,55 +7142,55 @@
     "storage": [
       {
         "name": "Dandenong LNG",
-        "value": 611.493
+        "value": 610.428
       },
       {
         "name": "Iona UGS",
-        "value": 9267.672
+        "value": 9207.767
       }
     ],
     "flows": [
       {
         "name": "EGP",
         "type": "Pipeline (Actual Demand)",
-        "value": 192.70399999999998
+        "value": 156.519
       },
       {
         "name": "Longford",
         "type": "Production",
-        "value": 461.406
+        "value": 419.198
       },
       {
         "name": "SWQP",
         "type": "Pipeline (Actual Demand)",
-        "value": 4.072
+        "value": 0.116
       },
       {
         "name": "QCLNG (Curtis Island)",
         "type": "LNG Export",
-        "value": 1422.568
+        "value": 1449.509
       },
       {
         "name": "APLNG (Curtis Island)",
         "type": "LNG Export",
-        "value": 1606.803
+        "value": 1591.935
       },
       {
         "name": "GLNG (Curtis Island)",
         "type": "LNG Export",
-        "value": 1045.055
+        "value": 1002.343
       },
       {
         "name": "Moomba",
         "type": "Production",
-        "value": 220.0
+        "value": 223.4
       }
     ],
-    "sttm_date": "2026-12-15",
+    "sttm_date": "2026-12-16",
     "weather_date": "2026-12-16",
     "weather_is_forecast": 1,
-    "storage_date": "2026-12-14",
-    "flows_date": "2026-12-14"
+    "storage_date": "2026-12-15",
+    "flows_date": "2026-12-15"
   },
   "scatter_melbourne": [
     {
