@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:09:55.912695+00:00",
+  "generated_at": "2026-12-24T03:02:48.105692+00:00",
   "history_days": 90,
   "health": {
     "status": "ok",
@@ -7,11 +7,6 @@
   },
   "sttm": {
     "ADL": [
-      {
-        "date": "2026-09-24",
-        "ex_ante": 10.61,
-        "ex_post": 10.7611
-      },
       {
         "date": "2026-09-25",
         "ex_ante": 10.6,
@@ -455,20 +450,20 @@
       {
         "date": "2026-12-22",
         "ex_ante": 13.1101,
-        "ex_post": null
+        "ex_post": 13.47
       },
       {
         "date": "2026-12-23",
         "ex_ante": 11.9989,
         "ex_post": null
+      },
+      {
+        "date": "2026-12-24",
+        "ex_ante": 12.0,
+        "ex_post": null
       }
     ],
     "BRI": [
-      {
-        "date": "2026-09-24",
-        "ex_ante": 11.0,
-        "ex_post": 11.59
-      },
       {
         "date": "2026-09-25",
         "ex_ante": 11.05,
@@ -912,20 +907,20 @@
       {
         "date": "2026-12-22",
         "ex_ante": 13.5025,
-        "ex_post": null
+        "ex_post": 13.39
       },
       {
         "date": "2026-12-23",
         "ex_ante": 12.63,
         "ex_post": null
+      },
+      {
+        "date": "2026-12-24",
+        "ex_ante": 12.0314,
+        "ex_post": null
       }
     ],
     "SYD": [
-      {
-        "date": "2026-09-24",
-        "ex_ante": 10.612,
-        "ex_post": 10.65
-      },
       {
         "date": "2026-09-25",
         "ex_ante": 10.45,
@@ -1369,21 +1364,21 @@
       {
         "date": "2026-12-22",
         "ex_ante": 12.96,
-        "ex_post": null
+        "ex_post": 12.96
       },
       {
         "date": "2026-12-23",
         "ex_ante": 12.0,
         "ex_post": null
+      },
+      {
+        "date": "2026-12-24",
+        "ex_ante": 11.5796,
+        "ex_post": null
       }
     ]
   },
   "dwgm": [
-    {
-      "date": "2026-09-24",
-      "price": 8.7512,
-      "is_forecast": 0
-    },
     {
       "date": "2026-09-25",
       "price": 8.41,
@@ -1826,21 +1821,22 @@
     },
     {
       "date": "2026-12-22",
-      "price": 11.121,
-      "is_forecast": 1
+      "price": 11.2,
+      "is_forecast": 0
     },
     {
       "date": "2026-12-23",
-      "price": 12.12,
+      "price": 10.991,
+      "is_forecast": 1
+    },
+    {
+      "date": "2026-12-24",
+      "price": 11.3,
       "is_forecast": 1
     }
   ],
   "storage": {
     "Dandenong LNG": [
-      {
-        "date": "2026-09-24",
-        "value": 637.806
-      },
       {
         "date": "2026-09-25",
         "value": 637.58
@@ -2196,13 +2192,13 @@
       {
         "date": "2026-12-22",
         "value": 612.378
+      },
+      {
+        "date": "2026-12-23",
+        "value": 614.655
       }
     ],
     "Iona UGS": [
-      {
-        "date": "2026-09-24",
-        "value": 12965.787
-      },
       {
         "date": "2026-09-25",
         "value": 13052.76
@@ -2558,15 +2554,15 @@
       {
         "date": "2026-12-22",
         "value": 9341.737
+      },
+      {
+        "date": "2026-12-23",
+        "value": 9441.184
       }
     ]
   },
   "weather": {
     "Adelaide": [
-      {
-        "date": "2026-09-24",
-        "hdd": 0.0
-      },
       {
         "date": "2026-09-25",
         "hdd": 0.0
@@ -2902,13 +2898,13 @@
       {
         "date": "2026-12-23",
         "hdd": 1.8500000000000014
+      },
+      {
+        "date": "2026-12-24",
+        "hdd": 1.6499999999999986
       }
     ],
     "Brisbane": [
-      {
-        "date": "2026-09-24",
-        "hdd": 0.0
-      },
       {
         "date": "2026-09-25",
         "hdd": 0.0
@@ -3244,13 +3240,13 @@
       {
         "date": "2026-12-23",
         "hdd": 0.0
+      },
+      {
+        "date": "2026-12-24",
+        "hdd": 0.0
       }
     ],
     "Melbourne": [
-      {
-        "date": "2026-09-24",
-        "hdd": 0.6000000000000014
-      },
       {
         "date": "2026-09-25",
         "hdd": 0.0
@@ -3594,13 +3590,13 @@
       {
         "date": "2026-12-23",
         "hdd": 0.0
+      },
+      {
+        "date": "2026-12-24",
+        "hdd": 3.5
       }
     ],
     "Sydney": [
-      {
-        "date": "2026-09-24",
-        "hdd": 0.4499999999999993
-      },
       {
         "date": "2026-09-25",
         "hdd": 0.0
@@ -3928,16 +3924,15 @@
       {
         "date": "2026-12-23",
         "hdd": 0.0
+      },
+      {
+        "date": "2026-12-24",
+        "hdd": 0.0
       }
     ]
   },
   "flows": {
     "EGP": [
-      {
-        "date": "2026-09-24",
-        "value": 143.274,
-        "type": "pipeline"
-      },
       {
         "date": "2026-09-25",
         "value": 140.95000000000002,
@@ -4382,14 +4377,14 @@
         "date": "2026-12-22",
         "value": 143.89499999999998,
         "type": "pipeline"
+      },
+      {
+        "date": "2026-12-23",
+        "value": 147.236,
+        "type": "pipeline"
       }
     ],
     "Longford": [
-      {
-        "date": "2026-09-24",
-        "value": 625.291,
-        "type": "production"
-      },
       {
         "date": "2026-09-25",
         "value": 620.792,
@@ -4834,14 +4829,14 @@
         "date": "2026-12-22",
         "value": 419.518,
         "type": "production"
+      },
+      {
+        "date": "2026-12-23",
+        "value": 403.102,
+        "type": "production"
       }
     ],
     "SWQP": [
-      {
-        "date": "2026-09-24",
-        "value": 0.081,
-        "type": "pipeline"
-      },
       {
         "date": "2026-09-25",
         "value": 0.139,
@@ -5286,14 +5281,14 @@
         "date": "2026-12-22",
         "value": 0.11,
         "type": "pipeline"
+      },
+      {
+        "date": "2026-12-23",
+        "value": 0.105,
+        "type": "pipeline"
       }
     ],
     "QCLNG (Curtis Island)": [
-      {
-        "date": "2026-09-24",
-        "value": 1326.797,
-        "type": "lng_export"
-      },
       {
         "date": "2026-09-25",
         "value": 1447.993,
@@ -5738,14 +5733,14 @@
         "date": "2026-12-22",
         "value": 1476.287,
         "type": "lng_export"
+      },
+      {
+        "date": "2026-12-23",
+        "value": 1476.887,
+        "type": "lng_export"
       }
     ],
     "APLNG (Curtis Island)": [
-      {
-        "date": "2026-09-24",
-        "value": 1644.06,
-        "type": "lng_export"
-      },
       {
         "date": "2026-09-25",
         "value": 1659.006,
@@ -6190,14 +6185,14 @@
         "date": "2026-12-22",
         "value": 1608.754,
         "type": "lng_export"
+      },
+      {
+        "date": "2026-12-23",
+        "value": 1576.071,
+        "type": "lng_export"
       }
     ],
     "GLNG (Curtis Island)": [
-      {
-        "date": "2026-09-24",
-        "value": 1038.106,
-        "type": "lng_export"
-      },
       {
         "date": "2026-09-25",
         "value": 1003.365,
@@ -6642,14 +6637,14 @@
         "date": "2026-12-22",
         "value": 1060.143,
         "type": "lng_export"
+      },
+      {
+        "date": "2026-12-23",
+        "value": 1060.751,
+        "type": "lng_export"
       }
     ],
     "Moomba": [
-      {
-        "date": "2026-09-24",
-        "value": 223.3,
-        "type": "production"
-      },
       {
         "date": "2026-09-25",
         "value": 225.4,
@@ -7094,6 +7089,11 @@
         "date": "2026-12-22",
         "value": 230.8,
         "type": "production"
+      },
+      {
+        "date": "2026-12-23",
+        "value": 228.0,
+        "type": "production"
       }
     ]
   },
@@ -7101,25 +7101,25 @@
     "sttm": [
       {
         "hub": "ADL",
-        "price": 11.9989
+        "price": 12.0
       },
       {
         "hub": "BRI",
-        "price": 12.63
+        "price": 12.0314
       },
       {
         "hub": "SYD",
-        "price": 12.0
+        "price": 11.5796
       }
     ],
     "dwgm": {
-      "date": "2026-12-21",
-      "price": 11.54
+      "date": "2026-12-22",
+      "price": 11.2
     },
     "weather": [
       {
         "city": "Adelaide",
-        "hdd": 1.8500000000000014
+        "hdd": 1.6499999999999986
       },
       {
         "city": "Brisbane",
@@ -7127,7 +7127,7 @@
       },
       {
         "city": "Melbourne",
-        "hdd": 0.0
+        "hdd": 3.5
       },
       {
         "city": "Sydney",
@@ -7137,55 +7137,55 @@
     "storage": [
       {
         "name": "Dandenong LNG",
-        "value": 612.378
+        "value": 614.655
       },
       {
         "name": "Iona UGS",
-        "value": 9341.737
+        "value": 9441.184
       }
     ],
     "flows": [
       {
         "name": "EGP",
         "type": "Pipeline (Actual Demand)",
-        "value": 143.89499999999998
+        "value": 147.236
       },
       {
         "name": "Longford",
         "type": "Production",
-        "value": 419.518
+        "value": 403.102
       },
       {
         "name": "SWQP",
         "type": "Pipeline (Actual Demand)",
-        "value": 0.11
+        "value": 0.105
       },
       {
         "name": "QCLNG (Curtis Island)",
         "type": "LNG Export",
-        "value": 1476.287
+        "value": 1476.887
       },
       {
         "name": "APLNG (Curtis Island)",
         "type": "LNG Export",
-        "value": 1608.754
+        "value": 1576.071
       },
       {
         "name": "GLNG (Curtis Island)",
         "type": "LNG Export",
-        "value": 1060.143
+        "value": 1060.751
       },
       {
         "name": "Moomba",
         "type": "Production",
-        "value": 230.8
+        "value": 228.0
       }
     ],
-    "sttm_date": "2026-12-23",
-    "weather_date": "2026-12-23",
+    "sttm_date": "2026-12-24",
+    "weather_date": "2026-12-24",
     "weather_is_forecast": 1,
-    "storage_date": "2026-12-22",
-    "flows_date": "2026-12-22"
+    "storage_date": "2026-12-23",
+    "flows_date": "2026-12-23"
   },
   "scatter_melbourne": [
     {
